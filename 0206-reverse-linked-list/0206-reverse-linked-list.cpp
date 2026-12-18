@@ -10,33 +10,30 @@
  */
 class Solution {
 public:
-  ListNode*reverse(ListNode*&head){
-    if(head==NULL || head->next==NULL){
-        return head;
-    }
-    ListNode*smallhead=reverse(head->next);
-    head->next->next=head;
-    head->next=NULL;
-    return smallhead;
+//   ListNode*reverse(ListNode*&head){
+//     if(head==NULL || head->next==NULL){
+//         return head;
+//     }
+//     ListNode*smallhead=reverse(head->next);
+//     head->next->next=head;
+//     head->next=NULL;
+//     return smallhead;
 
   
-}
+// }
     ListNode* reverseList(ListNode* head) {
-        return reverse(head);
-    //    ListNode*prev=NULL;
-    //    ListNode*curr=head;
-    //    ListNode*forward=NULL;
-    //    if(head==NULL ||head->next==NULL){
-    //     return head;
-    //    }
-    //    while(curr!=NULL){
-    //     forward=curr->next;
-    //     curr->next=prev;
-    //     prev=curr;
-    //     curr=forward;
-
-    //    }
-    //    return prev;
-    // }
+        ListNode*curr=head;
+        ListNode*prev=NULL;
+        ListNode*next1=NULL;
+        while(curr!=NULL){
+            next1=curr->next;
+            curr->next=prev;
+            prev=curr;
+            curr=next1;
+          
+        }
+       
+        return prev;
+   
     }
 };
