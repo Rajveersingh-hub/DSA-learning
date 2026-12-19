@@ -217,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/Rajveersingh-hub/DSA-learning/tree/master/0234-palindrome-linked-list) |
 | [0445-add-two-numbers-ii](https://github.com/Rajveersingh-hub/DSA-learning/tree/master/0445-add-two-numbers-ii) |
 | [0641-design-circular-deque](https://github.com/Rajveersingh-hub/DSA-learning/tree/master/0641-design-circular-deque) |
+| [0707-design-linked-list](https://github.com/Rajveersingh-hub/DSA-learning/tree/master/0707-design-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Rajveersingh-hub/DSA-learning/tree/master/0876-middle-of-the-linked-list) |
 ## Recursion
 |  |
@@ -269,6 +270,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/Rajveersingh-hub/DSA-learning/tree/master/0232-implement-queue-using-stacks) |
 | [0641-design-circular-deque](https://github.com/Rajveersingh-hub/DSA-learning/tree/master/0641-design-circular-deque) |
+| [0707-design-linked-list](https://github.com/Rajveersingh-hub/DSA-learning/tree/master/0707-design-linked-list) |
 ## Queue
 |  |
 | ------- |
