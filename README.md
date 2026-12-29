@@ -138,6 +138,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0069-sqrtx](https://github.com/Rajveersingh-hub/DSA-learning/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/Rajveersingh-hub/DSA-learning/tree/master/0268-missing-number) |
 | [0445-add-two-numbers-ii](https://github.com/Rajveersingh-hub/DSA-learning/tree/master/0445-add-two-numbers-ii) |
+| [0509-fibonacci-number](https://github.com/Rajveersingh-hub/DSA-learning/tree/master/0509-fibonacci-number) |
 | [2409-count-days-spent-together](https://github.com/Rajveersingh-hub/DSA-learning/tree/master/2409-count-days-spent-together) |
 ## Bit Manipulation
 |  |
@@ -170,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/Rajveersingh-hub/DSA-learning/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Rajveersingh-hub/DSA-learning/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/Rajveersingh-hub/DSA-learning/tree/master/0152-maximum-product-subarray) |
+| [0509-fibonacci-number](https://github.com/Rajveersingh-hub/DSA-learning/tree/master/0509-fibonacci-number) |
 ## Simulation
 |  |
 | ------- |
@@ -230,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0203-remove-linked-list-elements](https://github.com/Rajveersingh-hub/DSA-learning/tree/master/0203-remove-linked-list-elements) |
 | [0206-reverse-linked-list](https://github.com/Rajveersingh-hub/DSA-learning/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/Rajveersingh-hub/DSA-learning/tree/master/0234-palindrome-linked-list) |
+| [0509-fibonacci-number](https://github.com/Rajveersingh-hub/DSA-learning/tree/master/0509-fibonacci-number) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -414,4 +417,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Rajveersingh-hub/DSA-learning/tree/master/0005-longest-palindromic-substring) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/Rajveersingh-hub/DSA-learning/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
