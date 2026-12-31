@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/Rajveersingh-hub/DSA-learning/tree/master/0560-subarray-sum-equals-k) |
 | [0641-design-circular-deque](https://github.com/Rajveersingh-hub/DSA-learning/tree/master/0641-design-circular-deque) |
 | [0704-binary-search](https://github.com/Rajveersingh-hub/DSA-learning/tree/master/0704-binary-search) |
+| [0746-min-cost-climbing-stairs](https://github.com/Rajveersingh-hub/DSA-learning/tree/master/0746-min-cost-climbing-stairs) |
 | [0867-transpose-matrix](https://github.com/Rajveersingh-hub/DSA-learning/tree/master/0867-transpose-matrix) |
 | [0905-sort-array-by-parity](https://github.com/Rajveersingh-hub/DSA-learning/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/Rajveersingh-hub/DSA-learning/tree/master/0922-sort-array-by-parity-ii) |
@@ -174,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Rajveersingh-hub/DSA-learning/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/Rajveersingh-hub/DSA-learning/tree/master/0152-maximum-product-subarray) |
 | [0509-fibonacci-number](https://github.com/Rajveersingh-hub/DSA-learning/tree/master/0509-fibonacci-number) |
+| [0746-min-cost-climbing-stairs](https://github.com/Rajveersingh-hub/DSA-learning/tree/master/0746-min-cost-climbing-stairs) |
 ## Simulation
 |  |
 | ------- |
