@@ -173,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/Rajveersingh-hub/DSA-learning/tree/master/0005-longest-palindromic-substring) |
 | [0053-maximum-subarray](https://github.com/Rajveersingh-hub/DSA-learning/tree/master/0053-maximum-subarray) |
 | [0070-climbing-stairs](https://github.com/Rajveersingh-hub/DSA-learning/tree/master/0070-climbing-stairs) |
+| [0091-decode-ways](https://github.com/Rajveersingh-hub/DSA-learning/tree/master/0091-decode-ways) |
 | [0118-pascals-triangle](https://github.com/Rajveersingh-hub/DSA-learning/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Rajveersingh-hub/DSA-learning/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0152-maximum-product-subarray](https://github.com/Rajveersingh-hub/DSA-learning/tree/master/0152-maximum-product-subarray) |
@@ -263,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/Rajveersingh-hub/DSA-learning/tree/master/0005-longest-palindromic-substring) |
 | [0020-valid-parentheses](https://github.com/Rajveersingh-hub/DSA-learning/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Rajveersingh-hub/DSA-learning/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+| [0091-decode-ways](https://github.com/Rajveersingh-hub/DSA-learning/tree/master/0091-decode-ways) |
 | [0387-first-unique-character-in-a-string](https://github.com/Rajveersingh-hub/DSA-learning/tree/master/0387-first-unique-character-in-a-string) |
 | [0680-valid-palindrome-ii](https://github.com/Rajveersingh-hub/DSA-learning/tree/master/0680-valid-palindrome-ii) |
 | [2409-count-days-spent-together](https://github.com/Rajveersingh-hub/DSA-learning/tree/master/2409-count-days-spent-together) |
