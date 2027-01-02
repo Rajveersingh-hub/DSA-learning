@@ -97,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/Rajveersingh-hub/DSA-learning/tree/master/0560-subarray-sum-equals-k) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/Rajveersingh-hub/DSA-learning/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/Rajveersingh-hub/DSA-learning/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Rajveersingh-hub/DSA-learning/tree/master/1796-second-largest-digit-in-a-string) |
 | [2385-amount-of-time-for-binary-tree-to-be-infected](https://github.com/Rajveersingh-hub/DSA-learning/tree/master/2385-amount-of-time-for-binary-tree-to-be-infected) |
 ## Binary Search
 |  |
@@ -267,6 +268,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0091-decode-ways](https://github.com/Rajveersingh-hub/DSA-learning/tree/master/0091-decode-ways) |
 | [0387-first-unique-character-in-a-string](https://github.com/Rajveersingh-hub/DSA-learning/tree/master/0387-first-unique-character-in-a-string) |
 | [0680-valid-palindrome-ii](https://github.com/Rajveersingh-hub/DSA-learning/tree/master/0680-valid-palindrome-ii) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Rajveersingh-hub/DSA-learning/tree/master/1796-second-largest-digit-in-a-string) |
 | [2409-count-days-spent-together](https://github.com/Rajveersingh-hub/DSA-learning/tree/master/2409-count-days-spent-together) |
 ## Bracket Sequences
 |  |
